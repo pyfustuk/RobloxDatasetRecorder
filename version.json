@@ -1,6 +1,6 @@
 {
-  "version": "3.4.1",
+  "version": "3.5.0",
   "repo": "pyfustuk/RobloxDatasetRecorder",
   "branch": "main",
-  "notes": "Video-only mode by default (2.4x smaller uploads, no 1100 duplicate JPGs/5min), manifest-aware FPS + max-frames & blur filter in slice_video_to_frames.py. F9 PNG snapshot still works."
+  "notes": "Ukrainian UI + refined Studio Obsidian design, video-only default (2.4x smaller archives), updated KPI cards for video frames & manual F9 PNG snapshots."
 }
