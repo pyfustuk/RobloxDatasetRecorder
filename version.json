@@ -1,6 +1,6 @@
 {
-  "version": "3.4.0",
+  "version": "3.4.1",
   "repo": "pyfustuk/RobloxDatasetRecorder",
   "branch": "main",
-  "notes": "Auto-updater button, clean friend package, 60 FPS 1080p H.264 4:4:4, auto Google Drive installer."
+  "notes": "Video-only mode by default (2.4x smaller uploads, no 1100 duplicate JPGs/5min), manifest-aware FPS + max-frames & blur filter in slice_video_to_frames.py. F9 PNG snapshot still works."
 }

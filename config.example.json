@@ -11,7 +11,7 @@
   "dup_diff_threshold": 3.5,
   "segment_minutes": 10,
   "record_video": true,
-  "record_frames": true,
+  "record_frames": false,
   "auto_zip": true,
   "track_inputs": true,
   "upload_mode": "local",

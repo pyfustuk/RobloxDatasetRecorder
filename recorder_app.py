@@ -57,7 +57,7 @@ FIXED_PRESET = {
     "dup_diff_threshold": 3.5,
     "segment_minutes": 10,
     "record_video": True,
-    "record_frames": True,
+    "record_frames": False,
     "auto_zip": True,
     "track_inputs": True,
     "delete_local_after_upload": True,
