@@ -1,0 +1,21 @@
+{
+  "nick": "friend",
+  "tag": "ant_challenge",
+  "notes": "",
+  "video_fps": 60,
+  "video_preset": "x264_444_crf17",
+  "shot_every_s": 0.25,
+  "work_width": 0,
+  "frame_format": "jpg",
+  "jpg_quality": 98,
+  "dup_diff_threshold": 3.5,
+  "segment_minutes": 10,
+  "record_video": true,
+  "record_frames": true,
+  "auto_zip": true,
+  "track_inputs": true,
+  "upload_mode": "local",
+  "gdrive_dir": "",
+  "gdrive_folder_id": "1dbUEyGyFdr5BAZcg6qOO93jIJjBcXTo3",
+  "delete_local_after_upload": true
+}

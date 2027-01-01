@@ -1,0 +1,18 @@
+# Local user config & recorded data (never commit)
+config.json
+sessions/
+exports/
+incoming/
+merged_for_yolo/
+_backup_before_update/
+_unpacked_tmp/
+__pycache__/
+*.pyc
+*.zip
+*.mp4
+*.avi
+*.png
+*.jpg
+*.jpeg
+*.jsonl
+.rbr_write_test
