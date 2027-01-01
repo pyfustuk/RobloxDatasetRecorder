@@ -1,6 +1,6 @@
 {
-  "version": "3.5.0",
+  "version": "3.5.1",
   "repo": "pyfustuk/RobloxDatasetRecorder",
   "branch": "main",
-  "notes": "Ukrainian UI + refined Studio Obsidian design, video-only default (2.4x smaller archives), updated KPI cards for video frames & manual F9 PNG snapshots."
+  "notes": "Self-healing bootstrap_recorder.ps1 (auto Python 3.12 + local .venv + packages + setup_log.txt), smart start_recorder.vbs auto-runs setup if .venv missing, never closes silently."
 }

@@ -23,7 +23,7 @@ VERSION_URL = f"https://raw.githubusercontent.com/{REPO}/{BRANCH}/version.json"
 ZIP_URL = f"https://github.com/{REPO}/archive/refs/heads/{BRANCH}.zip"
 
 # Только безопасный белый список файлов программы
-UPDATE_ALLOW_EXTS = {".py", ".vbs", ".bat", ".md", ".json"}
+UPDATE_ALLOW_EXTS = {".py", ".vbs", ".bat", ".ps1", ".md", ".json"}
 PROTECTED_NAMES = {"config.json"}
 PROTECTED_DIRS = {"sessions", "exports", "incoming", "merged_for_yolo", "_backup_before_update", ".git", "__pycache__"}
 

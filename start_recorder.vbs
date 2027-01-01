@@ -1,11 +1,14 @@
 Option Explicit
-Dim fso, sh, dir, pyw
+Dim fso, sh, dir, venvPyw, venvPy, setupBat
 Set fso = CreateObject("Scripting.FileSystemObject")
 Set sh = CreateObject("WScript.Shell")
 dir = fso.GetParentFolderName(WScript.ScriptFullName)
-pyw = sh.ExpandEnvironmentStrings("%LOCALAPPDATA%\Programs\Python\Python312\pythonw.exe")
-If Not fso.FileExists(pyw) Then
-    pyw = "pythonw.exe"
-End If
 sh.CurrentDirectory = dir
-sh.Run """" & pyw & """ """ & dir & "\recorder_app.py""", 0, False
+venvPyw = dir & "\.venv\Scripts\pythonw.exe"
+venvPy = dir & "\.venv\Scripts\python.exe"
+setupBat = dir & "\setup_helper.bat"
+If fso.FileExists(venvPyw) And fso.FileExists(venvPy) Then
+    sh.Run """" & venvPyw & """ recorder_app.py", 0, False
+ElseIf fso.FileExists(setupBat) Then
+    sh.Run """" & setupBat & """", 1, False
+End If

@@ -1,8 +1,12 @@
 @echo off
-chcp 65001 >nul
 cd /d "%~dp0"
-if exist "%LOCALAPPDATA%\Programs\Python\Python312\pythonw.exe" (
-    start "" "%LOCALAPPDATA%\Programs\Python\Python312\pythonw.exe" "%~dp0recorder_app.py"
-) else (
-    start "" pythonw "%~dp0recorder_app.py"
+if not exist ".venv\Scripts\python.exe" (
+    call "%~dp0setup_helper.bat"
+    exit /b %errorlevel%
+)
+".venv\Scripts\python.exe" recorder_app.py
+if errorlevel 1 (
+    echo.
+    echo App exited with an error. See traceback above.
+    pause
 )

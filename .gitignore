@@ -16,3 +16,8 @@ __pycache__/
 *.jpeg
 *.jsonl
 .rbr_write_test
+.bss_write_probe
+.venv/
+_pip_cache/
+_tmp/
+setup_log.txt
